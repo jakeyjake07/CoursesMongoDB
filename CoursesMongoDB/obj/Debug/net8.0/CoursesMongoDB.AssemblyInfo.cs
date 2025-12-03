@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CoursesMongoDB")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1c414c6af1d8f4dc0f66b4d6e089579cf2605a6c")]
 [assembly: System.Reflection.AssemblyProductAttribute("CoursesMongoDB")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CoursesMongoDB")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
