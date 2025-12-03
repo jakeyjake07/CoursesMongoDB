@@ -1,0 +1,6 @@
+@CoursesMongoDB_HostAddress = http://localhost:5094
+
+GET {{CoursesMongoDB_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
